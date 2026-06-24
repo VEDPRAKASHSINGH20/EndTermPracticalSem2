@@ -1,0 +1,36 @@
+body { 
+  margin: 0; 
+  font-family: Arial, sans-serif; 
+  background: #f4f4f4; 
+} 
+ 
+.counter-box { 
+  width: 350px; 
+  margin: 100px auto; 
+  padding: 30px; 
+  text-align: center; 
+  background: white; 
+  border-radius: 10px; 
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+} 
+ 
+h1 { 
+  margin-bottom: 20px;
+  color: #007bff;
+
+} 
+ 
+h2 { 
+  font-size: 50px; 
+  margin-bottom: 20px; 
+  color: #007bff;
+} 
+ 
+.pos { 
+  color: green; 
+} 
+ 
+.neg { 
+  color: red; 
+} 
+ 
